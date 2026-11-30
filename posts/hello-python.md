@@ -12,7 +12,7 @@ Tags:python
 
 C++ 和 Python 的代码执行过程不同。
 
-<img src="https://gitee.com/wenswuu/pictures/raw/master/image-20261130193738418.webp" alt="image-20261130193738418" style="zoom:67%;" />
+<img src="https://gitee.com/wenswuu/pictures/raw/master/image-20261130193738418.webp" style="zoom:67%;" />
 
 C++ 在运行之前，编译器就已经将源代码转换成 CPU 可以直接执行的机器指令，并进行了大量优化。Python 通常先将源代码编译成字节码，再由 Python 虚拟机执行这些字节码。CPU 实际执行的是解释器的机器指令。因此，Python 多了一层运行时解释和调度开销。
 
