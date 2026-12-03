@@ -4,7 +4,7 @@ date: 2026-09-24 16:36:51
 Tags:python
 ---
 
-[python 100 days](https://github.com/jackfrued/Python-100-Days/tree/master), [cpython](https://zpoint.github.io/CPython-Internals/)
+[python 100 days](https://github.com/jackfrued/Python-100-Days/tree/master), [cpython](https://zpoint.github.io/CPython-Internals/).
 
 ### Python的运行效率
 
@@ -12,7 +12,7 @@ Tags:python
 
 C++ 和 Python 的代码执行过程不同。
 
-<img src="https://gitee.com/wenswuu/pictures/raw/master/image-20261130193738418.webp" style="zoom:67%;" />
+<img src="https://gitee.com/wenswuu/pictures/raw/master/image-20261130193738418.webp" style="zoom:100%;" />
 
 C++ 在运行之前，编译器就已经将源代码转换成 CPU 可以直接执行的机器指令，并进行了大量优化。Python 通常先将源代码编译成字节码，再由 Python 虚拟机执行这些字节码。CPU 实际执行的是解释器的机器指令。因此，Python 多了一层运行时解释和调度开销。
 
@@ -115,17 +115,8 @@ print(b[2:5])
 
   - match-case
 
-    ```python
-    status = 100
-    match status:
-        case 90:
-           print("太轻了")
-        case 100:
-            print("刚好")
-    ```
-
     
-
+  
 - 循环结构
   - for in循环
   - while循环
@@ -139,13 +130,15 @@ print(b[2:5])
 
 Python3中只有一种整数类型int，表示为长整型。
 
-2.list：由一系元素按特定顺序构成的数据序列。
+2.list：由一系元素按特定顺序构成的数据序列，列表是一种可变容器。
 
-操作列表：list.remove(), list.pop(), list.clear(), list.index("element",1), list.count("element"), list.sort(), list.reverse().
+操作列表：list.append(), list.remove(), list.pop(), list.clear(), list.index("element",1), list.count("element"), list.sort(), list.reverse().
 
 索引，切片运算，元素遍历，嵌套列表。
 
 3.tuple：多个元素按照一定顺序构成的序列。tuple和list最核心的区别就是：元组的元素不能修改。
+
+> 元组是不可变类型，不可变类型更适合多线程环境，且通常在创建时间上优于对应的可变类型。
 
 4.set：是一种无序、可变的数据类型，用于存储唯一的元素。集合中的元素不会重复，并且可以进行交集、并集、差集等常见的集合操作。
 
