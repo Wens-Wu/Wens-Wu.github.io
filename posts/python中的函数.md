@@ -1,5 +1,5 @@
 ---
-title: Python-函数
+title: Python中的函数
 date: 2026-12-14 21:24:19
 tags:
 ---
